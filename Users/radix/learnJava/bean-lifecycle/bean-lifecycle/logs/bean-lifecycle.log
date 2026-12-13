@@ -1,0 +1,17 @@
+2026-12-13T13:27:54.355+01:00  INFO 42109 --- [bean-lifecycle] [main] c.k.lifecycle.BeanLifecycleApplication   : Starting BeanLifecycleApplication using Java 21.0.6 with PID 42109 (/Users/radix/learnJava/bean-lifecycle/bin/main started by hypatia in /Users/radix/learnJava/bean-lifecycle)
+2026-12-13T13:27:54.356+01:00  INFO 42109 --- [bean-lifecycle] [main] c.k.lifecycle.BeanLifecycleApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-12-13T13:27:54.720+01:00  INFO 42109 --- [bean-lifecycle] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-13T13:27:54.727+01:00  INFO 42109 --- [bean-lifecycle] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-13T13:27:54.727+01:00  INFO 42109 --- [bean-lifecycle] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-13T13:27:54.742+01:00  INFO 42109 --- [bean-lifecycle] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 366 ms
+2026-12-13T13:27:54.879+01:00  INFO 42109 --- [bean-lifecycle] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-13T13:27:54.882+01:00  INFO 42109 --- [bean-lifecycle] [main] c.k.lifecycle.BeanLifecycleApplication   : Started BeanLifecycleApplication in 0.735 seconds (process running for 1.095)
+2026-12-13T13:28:02.630+01:00  INFO 42109 --- [bean-lifecycle] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-13T13:28:02.630+01:00  INFO 42109 --- [bean-lifecycle] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-13T13:28:02.632+01:00  INFO 42109 --- [bean-lifecycle] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-12-13T13:28:02.656+01:00  INFO 42109 --- [bean-lifecycle] [http-nio-8080-exec-1] com.kodilla.lifecycle.BeanMonitor        : Before initialization of bean: libraryManager
+2026-12-13T13:28:02.657+01:00  INFO 42109 --- [bean-lifecycle] [http-nio-8080-exec-1] com.kodilla.lifecycle.BeanMonitor        : After initialization of bean: libraryManager
+2026-12-13T13:28:03.485+01:00  INFO 42109 --- [bean-lifecycle] [http-nio-8080-exec-2] com.kodilla.lifecycle.BeanMonitor        : Before initialization of bean: libraryManager
+2026-12-13T13:28:03.487+01:00  INFO 42109 --- [bean-lifecycle] [http-nio-8080-exec-2] com.kodilla.lifecycle.BeanMonitor        : After initialization of bean: libraryManager
+2026-12-13T13:28:04.107+01:00  INFO 42109 --- [bean-lifecycle] [http-nio-8080-exec-3] com.kodilla.lifecycle.BeanMonitor        : Before initialization of bean: libraryManager
+2026-12-13T13:28:04.108+01:00  INFO 42109 --- [bean-lifecycle] [http-nio-8080-exec-3] com.kodilla.lifecycle.BeanMonitor        : After initialization of bean: libraryManager
