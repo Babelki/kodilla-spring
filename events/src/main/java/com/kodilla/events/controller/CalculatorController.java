@@ -18,13 +18,16 @@ public class CalculatorController implements ApplicationEventPublisherAware {
 	
 	private ApplicationEventPublisher publisher;
 	
-	/*@PostMapping(path = "add")
+	/*
+	@PostMapping(path = "add")
 	public void add(@RequestBody CalculatorDto calculatorDto) {
 		double result = calculatorDto.add();
 		
 		publisher.publishEvent(new CalculationPerformedEvent(
 				this, calculatorDto.getA(), calculatorDto.getB(), result, "add"));
-	}*/
+	}
+	*/
+	
 	@PostMapping(path = "add")
 	public double add(@RequestBody CalculatorDto calculatorDto) {
 	    double result = calculatorDto.add();
