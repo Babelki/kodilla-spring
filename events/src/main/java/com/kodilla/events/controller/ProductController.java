@@ -14,7 +14,7 @@ import com.kodilla.events.event.ProductRegisteredEvent;
 @RequestMapping("/v1/products")
 public class ProductController implements ApplicationEventPublisherAware{
 	private ApplicationEventPublisher publisher;
-	// Postman SEND
+	
 	@PostMapping(path = "createProduct")
 	public void createProduct(@RequestBody ProductDto productDto) {
 	      System.out.println("Register product: " + productDto.getProductName());
